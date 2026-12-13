@@ -1,0 +1,15 @@
+# Data (Kaggle competition data is not redistributed)
+data/raw/*.csv
+data/raw/*.zip
+data/processed/
+
+# Python / Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.claude/
+.agents/
